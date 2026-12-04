@@ -1,0 +1,5 @@
+
+{
+    "PATH_TO_TXT" : "app\\data\\txt\\Story(ru).txt",
+    "PATH_TO_ROADMAP": "app\\data\\json\\path.json"
+}
